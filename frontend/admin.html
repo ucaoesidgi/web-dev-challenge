@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Administration WDC</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html"
+        ><b>&lt;/&gt;</b> WEB DEV <em>CHALLENGE</em></a
+      ><a href="index.html">← Retour</a>
+    </header>
+    <main class="wrap section">
+      <label>ESPACE ADMINISTRATEUR</label>
+      <h1>Gestion de la compétition</h1>
+      <p>
+        Connectez-vous d'abord sur la page d'accueil avec le compte
+        administrateur.
+      </p>
+      <div class="leaders">
+        <section class="panel">
+          <h3>Publier un projet</h3>
+          <form id="projectForm">
+            <label>Groupe<select name="group_id" required></select></label
+            ><label>Semaine<select name="week_id" required></select></label
+            ><label>Titre<input name="title" required minlength="3" /></label
+            ><label
+              >Description<textarea
+                name="description"
+                required
+                minlength="10"
+              ></textarea></label
+            ><label
+              >Technologies<input
+                name="technologies"
+                value="HTML, CSS, JavaScript" /></label
+            ><label>Image URL<input name="image_url" type="url" /></label
+            ><label>Démo URL<input name="demo_url" type="url" /></label
+            ><label>GitHub URL<input name="github_url" type="url" /></label
+            ><button class="primary">Publier</button>
+          </form>
+        </section>
+        <section class="panel">
+          <h3>Ouvrir ou clôturer les votes</h3>
+          <form id="weekForm">
+            <label>Semaine<select name="week_id" required></select></label
+            ><label
+              >Statut<select name="status">
+                <option value="scheduled">Programmée</option>
+                <option value="open">Ouvrir les votes</option>
+                <option value="closed">Clôturer et publier</option>
+              </select></label
+            ><button class="primary">Mettre à jour</button>
+          </form>
+          <p id="adminMessage" class="notice"></p>
+        </section>
+      </div>
+    </main>
+    <script src="js/config.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>

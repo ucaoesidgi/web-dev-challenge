@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#081426" />
+    <title>WEB DEV CHALLENGE</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="topline">
+      <i></i> 11 SEMAINES · 10 GROUPES · 110 PROJETS
+      <span>HTML · CSS · JAVASCRIPT</span>
+    </div>
+    <header>
+      <a class="brand" href="#home"
+        ><b>&lt;/&gt;</b> WEB DEV <em>CHALLENGE</em></a
+      ><button id="menuToggle" class="menu">☰</button>
+      <nav id="nav">
+        <a href="#home">Accueil</a><a href="#projects">Projets</a
+        ><a href="#leaderboard">Classement</a><a href="#groups">Groupes</a
+        ><a href="#rules">Règlement</a>
+      </nav>
+      <div class="account">
+        <small id="userLabel">Visiteur</small
+        ><button class="outline" id="authButton">Se connecter</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap" id="home">
+        <div>
+          <label>LE CHALLENGE DU DÉVELOPPEMENT WEB</label>
+          <h1>Le talent se code.<br /><span>La victoire se vote.</span></h1>
+          <p>
+            Découvrez les créations de 10 groupes, explorez 110 projets et
+            soutenez vos réalisations préférées pendant 11 semaines.
+          </p>
+          <a class="primary" href="#projects">Explorer les projets ↗</a
+          ><a class="link" href="#rules">Comment ça marche ? →</a>
+        </div>
+        <div class="visual">
+          <div class="code">
+            <div class="dots">● ● ● <span>challenge.js</span></div>
+            <pre><i>01</i> <b>const</b> challenge = {
+<i>02</i>   name: <strong>'WEB DEV'</strong>,
+<i>03</i>   teams: <mark>10</mark>,
+<i>04</i>   weeks: <mark>11</mark>,
+<i>05</i>   projects: <mark>110</mark>,
+<i>06</i>   voting: <strong>true</strong>
+<i>07</i>};</pre>
+            <small>✓ Ready to build something great</small>
+          </div>
+          <div class="float f1">
+            ✦ <b>110 projets</b><small>À découvrir</small>
+          </div>
+          <div class="float f2">
+            ♥ <b>Votre voix compte</b><small>Un vote par semaine</small>
+          </div>
+        </div>
+      </section>
+      <section class="stats wrap">
+        <div><b>10</b><small>Groupes</small></div>
+        <div><b>11</b><small>Semaines</small></div>
+        <div><b>110</b><small>Projets attendus</small></div>
+        <div><b id="totalVotes">—</b><small>Votes enregistrés</small></div>
+      </section>
+      <section class="wrap section" id="projects">
+        <div class="heading">
+          <div>
+            <label>LES CRÉATIONS</label>
+            <h2>Projets <span>à découvrir.</span></h2>
+            <p>Explorez les réalisations et choisissez votre coup de cœur.</p>
+          </div>
+        </div>
+        <div class="filters">
+          <input
+            id="searchInput"
+            placeholder="⌕ Rechercher un projet…"
+          /><select id="weekFilter">
+            <option value="">Toutes les semaines</option></select
+          ><select id="groupFilter">
+            <option value="">Tous les groupes</option>
+          </select>
+        </div>
+        <div id="projectGrid" class="cards"><p>Chargement des projets…</p></div>
+        <p id="projectNotice" class="notice"></p>
+      </section>
+      <section class="dark">
+        <div class="wrap section" id="leaderboard">
+          <div class="heading">
+            <div>
+              <label>LA COMPÉTITION</label>
+              <h2>Le classement <span>du challenge.</span></h2>
+              <p>Les résultats sont publiés après la clôture des votes.</p>
+            </div>
+          </div>
+          <div class="leaders">
+            <div class="panel">
+              <div class="panelhead">
+                <b>Classement hebdomadaire</b
+                ><select id="resultWeek">
+                  <option value="">Choisir une semaine clôturée</option>
+                </select>
+              </div>
+              <div id="weeklyResults">Sélectionnez une semaine clôturée.</div>
+            </div>
+            <div class="panel champion">
+              <div>🏆</div>
+              <label>LE GRAND TITRE</label>
+              <h3>Champion du<br />WEB DEV CHALLENGE</h3>
+              <p>
+                Le classement général sera dévoilé à la fin des 11 semaines.
+              </p>
+              <div id="overallResults">Classement en attente.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="groups">
+        <div class="heading">
+          <div>
+            <label>LES ÉQUIPES</label>
+            <h2>10 groupes. <span>Une ambition.</span></h2>
+          </div>
+        </div>
+        <div id="groupGrid" class="groups"></div>
+      </section>
+      <section class="dark" id="rules">
+        <div class="wrap section">
+          <div class="heading">
+            <div>
+              <label>MODE D'EMPLOI</label>
+              <h2>Comment <span>participer ?</span></h2>
+            </div>
+          </div>
+          <div class="steps">
+            <article>
+              <b>01</b>
+              <h3>Découvrez</h3>
+              <p>Parcourez les projets et consultez leurs démonstrations.</p>
+            </article>
+            <article>
+              <b>02</b>
+              <h3>Connectez-vous</h3>
+              <p>Créez un compte pour participer au vote.</p>
+            </article>
+            <article>
+              <b>03</b>
+              <h3>Votez</h3>
+              <p>
+                Choisissez un seul projet par semaine. Votre vote est définitif.
+              </p>
+            </article>
+            <article>
+              <b>04</b>
+              <h3>Suivez</h3>
+              <p>Les résultats sont publiés après clôture.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="#home"
+          ><b>&lt;/&gt;</b> WEB DEV <em>CHALLENGE</em></a
+        ><span
+          >Les idées prennent vie, une ligne de code à la fois. · ©
+          <span id="year"></span
+        ></span>
+      </div>
+    </footer>
+    <dialog id="authDialog">
+      <form method="dialog" class="close"><button>×</button></form>
+      <div class="modal">
+        <label>REJOIGNEZ LE CHALLENGE</label>
+        <h2 id="authTitle">Bienvenue !</h2>
+        <p id="authIntro">Connectez-vous pour participer au vote.</p>
+        <div class="tabs">
+          <button type="button" data-mode="login" class="active">
+            Connexion</button
+          ><button type="button" data-mode="register">Créer un compte</button>
+        </div>
+        <form id="authForm">
+          <label id="nameField" class="hidden"
+            >Nom complet<input name="name" placeholder="Votre nom" /></label
+          ><label
+            >Adresse e-mail<input name="email" type="email" required /></label
+          ><label
+            >Mot de passe<input
+              name="password"
+              type="password"
+              minlength="8"
+              required /></label
+          ><button class="primary full" id="authSubmit">Se connecter</button>
+          <p id="authMessage" class="notice"></p>
+        </form>
+      </div>
+    </dialog>
+    <dialog id="projectDialog">
+      <form method="dialog" class="close"><button>×</button></form>
+      <div class="modal" id="projectDetail"></div>
+    </dialog>
+    <div id="toast"></div>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

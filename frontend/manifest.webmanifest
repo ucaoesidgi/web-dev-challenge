@@ -1,0 +1,8 @@
+{
+  "name": "WEB DEV CHALLENGE",
+  "short_name": "WDC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#081426",
+  "theme_color": "#081426"
+}
